@@ -264,8 +264,7 @@ fprintf('\nProducts composition:\n');
 x = n/sum(n); %fracció molar 
 
 for i = 1:length(species)
-    fprintf('%s: %.4f (%.2f%%)\n', ...
-        species{i}, x(i), x(i)*100);
+    fprintf('%s: %.4f (%.2f%%)\n',species{i}, x(i), x(i)*100);
 end
 
 piechart(x, species);
